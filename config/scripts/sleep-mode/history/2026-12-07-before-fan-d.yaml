@@ -1,0 +1,33 @@
+sequence:
+  - action: light.turn_off
+    metadata: {}
+    target:
+      device_id: a909d8ee73218b6e6629133ca926c1d4
+    data: {}
+  - action: switch.turn_off
+    metadata: {}
+    target:
+      device_id: eda27b2fd2baa1c958a32c0c7c86677a
+    data: {}
+  - action: light.turn_off
+    metadata: {}
+    target:
+      device_id: e05fdaf6d17b00b734c79a2ef3aae262
+    data: {}
+  - action: switch.turn_off
+    metadata: {}
+    target:
+      device_id: 25b986feb16d5017c90c6cfdd8881439
+    data: {}
+  - action: light.turn_off
+    metadata: {}
+    target:
+      device_id: bef2168b8ceab77a4d599f6447127453
+    data: {}
+  - action: switch.turn_on
+    metadata: {}
+    target:
+      device_id: 55ae8bc6732a840016d597617f2b46e3
+    data: {}
+alias: 취침모드
+description: ''

@@ -7,6 +7,7 @@
 [원달러 환율 안내 스크립트](scripts/usd-krw-briefing/README.md)는 호출 시 환율만 짧게 생성·재생한다.
 [Homenet2MQTT 코콤 엔티티](homenet2mqtt/kocom/README.md)는 h2m 애드온에서 직접 수정·복구한 월패드 엔티티 YAML이다.
 [평내호평역 지하철 안내 스크립트](scripts/subway-briefing/README.md)는 호출 시 상행 열차의 행선지와 남은 시간을 생성·재생하는 예제다. 적용 전 실제 센서 엔티티 ID를 확인한다.
+[취침모드 스크립트](scripts/sleep-mode/README.md)는 취침 시 조명과 `Fan - D`를 끄고 `Multi Plug - M`을 켜는 UI 관리 스크립트다.
 
 기존 환경을 가져올 때는 그 구조를 우선한다. 다음 경로는 필요할 때 생성한다.
 
