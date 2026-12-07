@@ -12,7 +12,7 @@
 | [ventilation-auto-off/](ventilation-auto-off/README.md) | 거실 환풍기 켜짐 2시간 후 자동 끄기 | 운영 사용 중, 2026-11-20 환풍기 엔티티 교체·저장 / 2시간 동작 미확인 |
 | [morning-briefing/](morning-briefing/README.md) | 날씨·일정·시장 아침 브리핑 (2026-11-27 일요일 브리핑 통합, 매일 실행) | 2026-11-21 HA 적용본 사용 중 / 통합본 로컬 작성·HA 미적용 |
 | [sunday-briefing/](sunday-briefing/README.md) | 일요일 브리핑 이력 보관 | 2026-11-27 아침 브리핑으로 통합. HA 적용 시 비활성화 대상 |
-| [lg-washer-tts/](lg-washer-tts/README.md) | LG 세탁기 완료 30분·20분·10분 전·완료 TTS 알림 통합 | 기존 10분 전 사용자 테스트 성공 / 통합본 로컬 수정·운영 미적용 |
+| [lg-washer-tts/](lg-washer-tts/README.md) | LG 세탁기 완료 30분·20분·10분·5분 전·완료 TTS 알림 통합 | 2026-12-07 5분 전 트리거 추가·HA UI 저장 완료 / 5분 전 실제 발화 미확인 |
 
 ## 보관 규칙
 

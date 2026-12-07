@@ -1,7 +1,7 @@
 # 2026-10-04 사용자 확인: 기존 10분 전 알림 테스트 성공.
 # 적용 위치: UI의 기존 10분 전 자동화 YAML 편집기. 기존 완료 자동화는 비활성화한다.
 alias: 세탁기 완료 전·완료 TTS 알림
-description: "예상 완료 30분·20분·10분 전과 완료 알림을 음성으로 안내"
+description: "예상 완료 30분·20분·10분·5분 전과 완료 알림을 음성으로 안내"
 triggers:
   - trigger: time
     id: "30"
@@ -18,6 +18,11 @@ triggers:
     at:
       entity_id: sensor.setaggi_remaining_time
       offset: "-00:10:00"
+  - trigger: time
+    id: "5"
+    at:
+      entity_id: sensor.setaggi_remaining_time
+      offset: "-00:05:00"
   - trigger: state
     id: complete
     entity_id: event.setaggi_notification
